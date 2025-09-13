@@ -1,0 +1,56 @@
+🚀 FICHA 3147247 - SEMANA 6: TESTING PERSONALIZADO
+
+📅 HOY: 6 horas de testing con metodología anti-copy-paste
+
+🎯 CADA UNO TIENE SU DOMINIO ÚNICO:
+• BONILLA → 🦷 Clínica Dental → dental_
+• OSPINA → 💄 Centro Estético → estetica_
+• CORTES → 🧪 Laboratorio → lab_
+• RODRIGUEZ → 🚗 Autolavado → wash_
+• MARTINEZ → 📸 Fotografía → photo_
+• BAQUERO → 🎉 Eventos → event_
+• MORALES → 🐕 Grooming → groom_
+• VELANDIA → 🍽️ Catering → catering_
+• MONROY → 🧘 Spa → spa_
+• AMAYA → 🎵 Música → music_
+• MUÑOZ Z → 🚙 Rent Car → rental_
+• GODOY → ⚰️ Funeraria → funeral_
+• SIERRA → 📦 Courier → courier_
+• TANGARIFE → 🛡️ Seguridad → security_
+• ROMERO → 🌱 Jardinería → garden_
+• BELTRAN → 🔧 Plomería → plumber_
+• FONSECA → ⚡ Electricidad → electric_
+• MUÑOZ C → 👕 Lavandería → laundry_
+• BETANCOURT → 📦 Mudanzas → moving_
+• PEREZ → 🎨 Diseño → design_
+• LEON → 🪑 Carpintería → wood_
+• TRIVIÑO → 💃 Baile → dance_
+• AVELLA → 🧠 Psicología → psych_
+• MACIAS → 🥗 Nutrición → nutri_
+• MANRIQUE → 🔑 Cerrajería → keys_
+• TRAVIEZO → 🗣️ Idiomas → lang_
+• GARCIA → 🧽 Limpieza → clean_
+• MEDRANO → 💻 Reparación PC → tech_
+
+🚫 REGLAS:
+❌ NO copiar (cada dominio es diferente)
+✅ Tests específicos de TU negocio
+✅ Cobertura >80% en TU módulo
+
+💡 EJEMPLO:
+```python
+# TU implementation específica
+def test_create_tu_entidad_especifica(self, client):
+    data = {
+        "campo_especifico_tu_negocio": "valor",
+        # Campos únicos de tu dominio
+    }
+```
+
+⚖️ COPY-PASTE = -50% NOTA
+
+🎉 RESULTADO: Suite de tests única que nadie más puede tener
+
+📍 Ver detalles completos en carpeta ficha-3147247/
+
+¡Vamos por una semana de testing de excelencia! 💪

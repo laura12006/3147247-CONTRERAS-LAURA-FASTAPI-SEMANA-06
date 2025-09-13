@@ -1,0 +1,74 @@
+🚀 FICHA 3147247 - SEMANA 6: TESTING PERSONALIZADO
+
+📋 CADA ESTUDIANTE TIENE UN DOMINIO ÚNICO:
+
+BONILLA DIAZ → 🦷 Clínica Dental (paciente) → dental_
+OSPINA ARIZA → 💄 Centro Estético (tratamiento) → estetica_
+CORTES BAQUERO → 🧪 Laboratorio (muestra) → lab_
+RODRIGUEZ CRISTO → 🚗 Autolavado (servicio) → wash_
+MARTINEZ TRILLOS → 📸 Fotografía (sesion) → photo_
+BAQUERO VILLARRAGA → 🎉 Eventos (evento) → event_
+MORALES LOPEZ → 🐕 Mascotas Grooming (cita) → groom_
+VELANDIA ROJAS → 🍽️ Catering (menu) → catering_
+MONROY MALAVER → 🧘 Spa (reserva) → spa_
+AMAYA PATIÑO → 🎵 Academia Música (clase) → music_
+MUÑOZ ZABALA → 🚙 Rent a Car (alquiler) → rental_
+GODOY GOMEZ → ⚰️ Funeraria (servicio) → funeral_
+SIERRA ROJAS → 📦 Courier (envio) → courier_
+TANGARIFE MARTINEZ → 🛡️ Seguridad (guardia) → security_
+ROMERO NIÑO → 🌱 Jardinería (proyecto) → garden_
+BELTRAN RODRIGUEZ → 🔧 Plomería (reparacion) → plumber_
+FONSECA GOMEZ → ⚡ Electricidad (instalacion) → electric_
+MUÑOZ CONTRERAS → 👕 Lavandería (pedido) → laundry_
+BETANCOURT BUITRAGO → 📦 Mudanzas (traslado) → moving_
+PEREZ VARGAS → 🎨 Diseño Gráfico (proyecto) → design_
+LEON GUZMAN → 🪑 Carpintería (mueble) → wood_
+TRIVIÑO LOPEZ → 💃 Academia Baile (inscripcion) → dance_
+AVELLA FONSECA → 🧠 Psicología (consulta) → psych_
+MACIAS ARIAS → 🥗 Nutrición (plan) → nutri_
+MANRIQUE TORRES → 🔑 Cerrajería (trabajo) → keys_
+TRAVIEZO MIJARES → 🗣️ Academia Idiomas (curso) → lang_
+GARCIA GUEVARA → 🧽 Limpieza (contrato) → clean_
+MEDRANO RODRIGUEZ → 💻 Reparación PC (diagnostico) → tech_
+
+🎯 TU TAREA HOY (6 HORAS):
+1. Busca tu apellido en la lista
+2. Implementa tests específicos para TU dominio
+3. NO copies código de compañeros (diferentes negocios)
+4. Logra cobertura >80% en TU módulo
+
+🚨 IMPORTANTE:
+✅ Cada test debe ser específico de tu negocio
+❌ PROHIBIDO copiar (código será completamente diferente)
+✅ Framework genérico se personaliza 100%
+
+💡 EJEMPLO PERSONALIZACIÓN:
+
+Si eres BONILLA (Clínica Dental):
+def test_create_paciente_dental(self, client):
+    data = {
+        "nombre": "María García",
+        "edad": 35,
+        "historial_medico": "Sin alergias",
+        "tipo_tratamiento": "limpieza_dental"
+    }
+    # Tests específicos de odontología
+
+Si eres OSPINA (Centro Estético):
+def test_create_tratamiento_estetico(self, client):
+    data = {
+        "nombre_tratamiento": "Limpieza facial",
+        "duracion_minutos": 60,
+        "tipo_piel": "mixta"
+    }
+    # Tests específicos de estética
+
+⚖️ VERIFICACIÓN:
+- Instructor verifica que NO hay código idéntico
+- Tests deben reflejar lógica específica del dominio
+- Penalización por copy-paste: -50% nota
+
+🎉 RESULTADO:
+Al final tendrás una suite de tests única para TU tipo de negocio, diferenciándote profesionalmente.
+
+¡FICHA 3147247 SERÁ REFERENTE EN TESTING PERSONALIZADO! 🚀

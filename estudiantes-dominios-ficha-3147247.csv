@@ -1,0 +1,29 @@
+apellido,dominio,entidad,prefijo,modulo,email
+BONILLA DIAZ,Clínica Dental,paciente,dental_,test_dental,bonilla.diaz@estudiante.edu.co
+OSPINA ARIZA,Centro Estético,tratamiento,estetica_,test_estetica,ospina.ariza@estudiante.edu.co
+CORTES BAQUERO,Laboratorio,muestra,lab_,test_lab,cortes.baquero@estudiante.edu.co
+RODRIGUEZ CRISTO,Autolavado,servicio,wash_,test_wash,rodriguez.cristo@estudiante.edu.co
+MARTINEZ TRILLOS,Fotografía,sesion,photo_,test_photo,martinez.trillos@estudiante.edu.co
+BAQUERO VILLARRAGA,Eventos,evento,event_,test_event,baquero.villarraga@estudiante.edu.co
+MORALES LOPEZ,Mascotas Grooming,cita,groom_,test_groom,morales.lopez@estudiante.edu.co
+VELANDIA ROJAS,Catering,menu,catering_,test_catering,velandia.rojas@estudiante.edu.co
+MONROY MALAVER,Spa,reserva,spa_,test_spa,monroy.malaver@estudiante.edu.co
+AMAYA PATIÑO,Academia Música,clase,music_,test_music,amaya.patino@estudiante.edu.co
+MUÑOZ ZABALA,Rent a Car,alquiler,rental_,test_rental,munoz.zabala@estudiante.edu.co
+GODOY GOMEZ,Funeraria,servicio,funeral_,test_funeral,godoy.gomez@estudiante.edu.co
+SIERRA ROJAS,Courier,envio,courier_,test_courier,sierra.rojas@estudiante.edu.co
+TANGARIFE MARTINEZ,Seguridad,guardia,security_,test_security,tangarife.martinez@estudiante.edu.co
+ROMERO NIÑO,Jardinería,proyecto,garden_,test_garden,romero.nino@estudiante.edu.co
+BELTRAN RODRIGUEZ,Plomería,reparacion,plumber_,test_plumber,beltran.rodriguez@estudiante.edu.co
+FONSECA GOMEZ,Electricidad,instalacion,electric_,test_electric,fonseca.gomez@estudiante.edu.co
+MUÑOZ CONTRERAS,Lavandería,pedido,laundry_,test_laundry,munoz.contreras@estudiante.edu.co
+BETANCOURT BUITRAGO,Mudanzas,traslado,moving_,test_moving,betancourt.buitrago@estudiante.edu.co
+PEREZ VARGAS,Diseño Gráfico,proyecto,design_,test_design,perez.vargas@estudiante.edu.co
+LEON GUZMAN,Carpintería,mueble,wood_,test_wood,leon.guzman@estudiante.edu.co
+TRIVIÑO LOPEZ,Academia Baile,inscripcion,dance_,test_dance,trivino.lopez@estudiante.edu.co
+AVELLA FONSECA,Psicología,consulta,psych_,test_psych,avella.fonseca@estudiante.edu.co
+MACIAS ARIAS,Nutrición,plan,nutri_,test_nutri,macias.arias@estudiante.edu.co
+MANRIQUE TORRES,Cerrajería,trabajo,keys_,test_keys,manrique.torres@estudiante.edu.co
+TRAVIEZO MIJARES,Academia Idiomas,curso,lang_,test_lang,traviezo.mijares@estudiante.edu.co
+GARCIA GUEVARA,Limpieza,contrato,clean_,test_clean,garcia.guevara@estudiante.edu.co
+MEDRANO RODRIGUEZ,Reparación PC,diagnostico,tech_,test_tech,medrano.rodriguez@estudiante.edu.co
